@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiz & API</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="logo">Quiz & API</div>
+    <nav class="nav">
+      <a href="#carousel">Carousel</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#api">Fetch API</a>
+    </nav>
+  </header>
+
+  <main class="grid">
+    <section id="carousel-section" class="card">
+      <h2>Image Carousel</h2>
+      <p class="small">Autoplay with pause on hover, keyboard controls and indicators.</p>
+      <div class="carousel" id="carousel" aria-label="Image carousel">
+        <div class="slide active"><img src="https://picsum.photos/id/1015/1200/600" alt="Landscape 1"></div>
+        <div class="slide"><img src="https://picsum.photos/id/1024/1200/600" alt="Landscape 2"></div>
+        <div class="slide"><img src="https://picsum.photos/id/1035/1200/600" alt="Landscape 3"></div>
+
+        <div class="carousel-controls">
+          <button class="btn" id="prevBtn" aria-label="Previous slide">&larr;</button>
+          <button class="btn" id="nextBtn" aria-label="Next slide">&rarr;</button>
+        </div>
+
+        <div class="indicators" id="indicators" role="tablist" aria-label="Slide indicators"></div>
+      </div>
+    </section>
+
+    <section id="quiz" class="card">
+      <h2>Interactive Quiz</h2>
+      <p class="small">Answer the questions and get a score at the end.</p>
+      <div class="quiz" id="quizApp">
+        <!-- quiz content rendered by JS -->
+      </div>
+    </section>
+
+    <section id="api" class="card" style="grid-column: span 2;">
+      <h2>Fetch Data from a Public API</h2>
+      <p class="small">Click the button to fetch a random joke from a public API.</p>
+      <div class="row" style="margin-bottom:12px;">
+        <button class="btn" id="getJokeBtn">Get a Random Joke</button>
+        <button class="btn" id="clearJokeBtn">Clear</button>
+      </div>
+      <div class="api-output" id="apiOutput">No joke yet — click the button.</div>
+
+      <hr style="margin:16px 0;border:none;border-top:1px solid #eef2ff;">
+      <h3 style="margin-top:0;">Weather</h3>
+      <p class="small">Enter the city name so you can find weather of the city.</p>
+      <div class="row" style="margin-top:8px;">
+        <input id="cityInput" type="text" placeholder="Enter city (e.g., London)" style="padding:8px 10px;border-radius:8px;border:1px solid #e6e9ef;flex:1;">
+        <button class="btn" id="getWeatherBtn">Get Weather</button>
+      </div>
+      <div class="api-output hidden" id="weatherOutput"></div>
+    </section>
+  </main>
+
+  <footer class="footer card">
+    <div>Made by Deepak Kumar Gupta</div>
+  </footer>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
